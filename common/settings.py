@@ -10,7 +10,7 @@ class Settings:
     pg_host: str = os.getenv("POSTGRES_HOST", "localhost")
     pg_port: int = int(os.getenv("POSTGRES_PORT", "5432"))
 
-    # Optional external API keys
+    # external API keys
     fred_api_key: str = os.getenv("FRED_API_KEY", "")
 
     def pgsql_dsn(self) -> str:
